@@ -1,7 +1,6 @@
 #include "graph.h"
 /*********************
-Name: Izzy Uhlemann
-Final Project: Graphs
+Author: Izzy Uhlemann
 Purpose of the file: This file, bintree.cpp,
 implements the methods used by the Graph class.
 **********************/

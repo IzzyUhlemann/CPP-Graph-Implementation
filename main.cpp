@@ -1,6 +1,5 @@
 /*********************
-Name: Izzy Uhlemann
-Final Project: Graphs
+Author: Izzy Uhlemann
 Purpose of the file: This is the driver file
 for the application.
 **********************/

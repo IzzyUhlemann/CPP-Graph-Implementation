@@ -1,6 +1,5 @@
 /*********************
-Name: Izzy Uhlemann
-Final Project: Graphs
+Author: Izzy Uhlemann
 Purpose of the file: This file, graph.h,
 defines the Graph class and its methods.
 **********************/

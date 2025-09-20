@@ -1,6 +1,5 @@
 /*********************
-Name: Izzy Uhlemann
-Final Project: Graphs
+Author: Izzy Uhlemann
 Purpose of the file: This file, data.h,
 defines the data structs needed for the
 adjacency list used by the Graph class.
